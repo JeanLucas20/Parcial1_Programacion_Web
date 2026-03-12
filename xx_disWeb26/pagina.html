@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bootstrap</title>
+
+<link rel="icon" type="image/png" href="Imagenes/favicon_clase.png">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body>
+<header class="encabezado">
+    <img src="Imagenes/uis.png" class="logo">
+    <h3>UNIVERSIDAD INDUSTRIAL DE SANTANDER</h3>
+</header>
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container-fluid">
+        <ul class="navbar-nav mx-auto">
+            <li class="nav-item">
+                <a class="nav-link"
+                   onclick="mostrarFormulario()"
+                   data-bs-toggle="tooltip"
+                   data-bs-placement="bottom"
+                   title="Ver formulario con controles HTML5">
+                    Formulario HTML5
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link"
+                   onclick="mostrarWikipedia()"
+                   data-bs-toggle="tooltip"
+                   data-bs-placement="bottom"
+                   title="Abrir portada de Wikipedia">
+                    Wikipedia
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link"
+                   onclick="mostrarFotografia()
+"
+                   data-bs-toggle="tooltip"
+                   data-bs-placement="bottom"
+                   title="Ver una fotografía centrada">
+                    Una fotografía
+                </a>
+            </li>
+        </ul>
+    </div>
+</nav>
+
+<div class="container-fluid contenido">
+<div class="row">
+
+    <div class="col-md-12">
+        <h4 class="titulo" id="tituloAnimales">Animales</h4>
+    </div>
+
+    <div class="col-md-3 sidebar">
+        <a onclick="mostrarCarrusel()">Inicio</a>
+        <a onclick="mostrarCuento()">Cuento</a>
+        <a onclick="mostrarArcoiris()">Arcoíris</a>
+        <a onclick="mostrarMosaico()">Mosaico Multimedia</a>
+    </div>
+
+    <div class="col-md-9">
+
+        <!-- CARRUSEL -->
+        <div id="carruselAnimales" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carruselAnimales" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#carruselAnimales" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#carruselAnimales" data-bs-slide-to="2"></button>
+                <button type="button" data-bs-target="#carruselAnimales" data-bs-slide-to="3"></button>
+            </div>
+
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Golde33443.jpg">
+                    <div class="carousel-caption"><h5>Perro</h5></div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Cat03.jpg">
+                    <div class="carousel-caption"><h5>Gato</h5></div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308">
+                    <div class="carousel-caption"><h5>Conejo</h5></div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1548767797-d8c844163c4c">
+                    <div class="carousel-caption"><h5>Hamster</h5></div>
+                </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#carruselAnimales" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carruselAnimales" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+
+        <!-- CUENTO -->
+        <div id="cuento">
+            <h1 style="text-align:center;color:darkblue;">EL GUARDIÁN DE LA BIBLIOTECA INFINITA</h1>
+            <div class="contenedor">
+                <img src="Imagenes/imagencuento.jpeg">
+                <div class="texto">
+                    <p>
+                    En un valle oculto por montañas que arañaban el cielo, existía una biblioteca sin paredes.
+                    No se alzaba con ladrillos, sino que había crecido entre las raíces gigantescas de árboles ancestrales.
+                    </p>
+                    <p>
+                    El Guardián de este santuario era Elian, un anciano de barba tan larga y blanca que parecía tejida con hilos de nube.
+                    </p>
+                    <p>
+                    Un atardecer, la paz se rompió. El cielo se tiñó de un violeta antinatural y un frío sepulcral descendió sobre el valle.
+                    </p>
+                    <p>
+                    Para salvar el Libro de los Orígenes, Elian cruzó el Sendero de los Susurros hasta llegar al Puente de las Palabras Perdidas.
+                    </p>
+                    <p>
+                    La Sombra, que solo conocía el silencio, se encogió ante el estruendo de la vida y el brillo de la fantasía.
+                    </p>
+                    <p>
+                    Entrégame el origen, anciano —siseó la Sombra con una voz que sonaba a ceniza—.
+                    El mundo es más simple sin recuerdos. Sin historias, no hay dolor, solo un vacío perfecto.
+                    </p>
+                    <p>
+                    Elian no retrocedió. Con manos firmes, abrió el gran libro. No buscó conjuros, sino que invocó
+                    su imaginación. Visualizó con una fuerza arrolladora la calidez del primer sol, el estallido de
+                    una carcajada y el color de las flores tras la lluvia. De las páginas brotaron torrentes de luz
+                    que tomaron forma: dragones de fuego dorado, caballeros de cristal y hadas tejidas con arcoíris
+                    arremetieron contra la oscuridad.
+                    </p>
+                    <p>
+                    Elian regresó a su silla de roble bajo las raíces brillantes. Los libros volvieron a abrirse,
+                    impacientes por contar sus nuevas aventuras. El Guardián sonrió, acariciando el lomo de un viejo
+                    ejemplar, sabiendo que mientras alguien se atreviera a soñar, la Biblioteca Infinita jamás
+                    cerraría sus puertas.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ARCOIRIS -->
+        <div id="arcoiris">
+            <div class="tituloArcoiris">
+                <span class="a">A</span><span class="r">r</span><span class="c">c</span><span class="o">o</span>
+                <span class="i">i</span><span class="r2">r</span><span class="i2">i</span><span class="s">s</span>
+            </div>
+            <div class="contenedorArcoiris">
+                <img src="Imagenes/arcoiris.jpeg" width="350">
+                <div class="textoArcoiris">
+                    <p>
+                        Un arcoíris no es un objeto físico colgado en el cielo. Es un fenómeno óptico y
+                        meteorológico que surge de la interacción entre la luz solar y las gotas de agua en
+                        la atmósfera.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- MOSAICO MULTIMEDIA -->
+        <div id="mosaico">
+            <!-- VIDEOS -->
+            <div class="mosaico-section mosaico-videos">
+                <h2>Videos</h2>
+                <div class="row g-3 justify-content-center">
+
+                    <!-- Video 1 -->
+                    <div class="col-md-4">
+                      <div class="card">
+                        <img src="https://img.youtube.com/vi/GjQZ7pE10YE/hqdefault.jpg"
+                             class="img-fluid" alt="100 Jugadas Que Indican por que Ronaldinho Era Llamado el Brujo">
+                        <h5 class="card-title mt-2">
+                          100 Jugadas Que Indican por que Ronaldinho Era Llamado el Brujo
+                        </h5>
+                        <button class="btn btn-dark"
+                                onclick="window.open('https://youtu.be/GjQZ7pE10YE?si=dVPrnGYHa5skKDjZ','_blank')">
+                          Ver video
+                        </button>
+                      </div>
+                    </div>
+
+                    <!-- Video 2 -->
+                    <div class="col-md-4">
+                      <div class="card">
+                        <img src="https://img.youtube.com/vi/mhfJSTJTnXU/hqdefault.jpg"
+                             class="img-fluid" alt="Cristiano Ronaldo Skills">
+                        <h5 class="card-title mt-2">
+                          Cristiano Ronaldo ► 100+ LEGENDARY Skills Impossible To Forget
+                        </h5>
+                        <button class="btn btn-dark"
+                                onclick="window.open('https://youtu.be/mhfJSTJTnXU?si=6Bc7MDEe0ETP-rzz','_blank')">
+                          Ver video
+                        </button>
+                      </div>
+                    </div>
+
+                    <!-- Video 3 -->
+                    <div class="col-md-4">
+                      <div class="card">
+                        <img src="https://img.youtube.com/vi/OYq0sSANBEQ/hqdefault.jpg"
+                             class="img-fluid" alt="Neymar Skills">
+                        <h5 class="card-title mt-2">
+                          Neymar Jr 2011 👑 Ballon D'Or Level Skills, Goals, Showboating, Dribbling and Pace
+                        </h5>
+                        <button class="btn btn-dark"
+                                onclick="window.open('https://youtu.be/OYq0sSANBEQ?si=mNVjFVCkkuE8yLHF','_blank')">
+                          Ver video
+                        </button>
+                      </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- MUSICA -->
+            <div class="mosaico-section mosaico-musica">
+                <h2>Música</h2>
+                <div class="row g-3 align-items-stretch">
+                    <!-- Vallenato -->
+                    <div class="col-md-4">
+                        <div class="card">
+                            <h5 class="card-title">Vallenato</h5>
+                            <audio controls style="width:100%; margin-top:10px;">
+                                <source src="Audios/Diomedes Díaz - Mi Ahijado  (Letra Oficial)(MP3_160K).mp3" type="audio/mpeg">
+                            </audio>
+                            <audio controls style="width:100%; margin-top:10px;">
+                                <source src="Audios/Todo de Cabeza - Kaleth Morales (Letra)(MP3_160K).mp3" type="audio/mpeg">
+                            </audio>
+                        </div>
+                    </div>
+                    <!-- Popular -->
+                    <div class="col-md-4">
+                        <div class="card">
+                            <h5 class="card-title">Popular</h5>
+                            <audio controls style="width:100%; margin-top:10px;">
+                                <source src="Audios/Aventurero - Yeison Jiménez (Video Oficial)(MP3_160K)_1.mp3" type="audio/mpeg">
+                            </audio>
+                            <audio controls style="width:100%; margin-top:10px;">
+                                <source src="Audios/Yeison Jimenez_ Luis Alfonso l Destino Final (Video Oficial)(MP3_160K)_1.mp3" type="audio/mpeg">
+                            </audio>
+                        </div>
+                    </div>
+                    <!-- Merengue -->
+                    <div class="col-md-4">
+                        <div class="card">
+                            <h5 class="card-title">Merengue</h5>
+                            <audio controls style="width:100%; margin-top:10px;">
+                                <source src="Audios/Elvis Crespo - Nuestra Cancion (Cover Audio)(MP3_160K)_1.mp3" type="audio/mpeg">
+                            </audio>
+                            <audio controls style="width:100%; margin-top:10px;">
+                                <source src="Audios/Una Fotografia(MP3_160K).mp3" type="audio/mpeg">
+                            </audio>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- FORMULARIO HTML5 -->
+        <div id="formularioHtml">
+            <div class="formulario">
+                <h2>Cuestionario General</h2>
+                <form>
+                    <div class="pregunta">
+                        <label>1. ¿Qué tipo de música prefieres?</label><br>
+                        <input type="radio" name="musica"> Pop<br>
+                        <input type="radio" name="musica"> Rock<br>
+                        <input type="radio" name="musica"> Reggaetón<br>
+                        <input type="radio" name="musica"> Electrónica
+                    </div>
+
+                    <div class="pregunta">
+                        <label>2. ¿Qué actividades disfrutas hacer?</label><br>
+                        <input type="checkbox"> Leer<br>
+                        <input type="checkbox"> Ver películas<br>
+                        <input type="checkbox"> Jugar videojuegos<br>
+                        <input type="checkbox"> Hacer deporte
+                    </div>
+
+                    <div class="pregunta">
+                        <label>3. ¿Cuál es tu comida favorita?</label><br>
+                        <select>
+                            <option>Pizza</option>
+                            <option>Hamburguesa</option>
+                            <option>Pasta</option>
+                            <option>Ensalada</option>
+                        </select>
+                    </div>
+
+                    <div class="pregunta">
+                        <label>4. Completa: Me gustaría viajar a...</label><br>
+                        <input type="text">
+                    </div>
+
+                    <div class="pregunta">
+                        <label>5. ¿Qué clima prefieres?</label><br>
+                        <input type="radio" name="clima"> Caluroso<br>
+                        <input type="radio" name="clima"> Frío<br>
+                        <input type="radio" name="clima"> Templado
+                    </div>
+
+                    <div class="pregunta">
+                        <label>6. ¿Qué redes sociales usas?</label><br>
+                        <input type="checkbox"> Instagram<br>
+                        <input type="checkbox"> Facebook<br>
+                        <input type="checkbox"> TikTok<br>
+                        <input type="checkbox"> X / Twitter
+                    </div>
+
+                    <div class="pregunta">
+                        <label>7. ¿Cuál es tu día favorito de la semana?</label><br>
+                        <select>
+                            <option>Lunes</option>
+                            <option>Martes</option>
+                            <option>Miércoles</option>
+                            <option>Jueves</option>
+                            <option>Viernes</option>
+                            <option>Sábado</option>
+                            <option>Domingo</option>
+                        </select>
+                    </div>
+
+                    <div class="pregunta">
+                        <label>8. Completa: Mi pasatiempo favorito es...</label><br>
+                        <input type="text">
+                    </div>
+
+                    <div class="pregunta">
+                        <label>9. ¿Qué tipo de películas prefieres?</label><br>
+                        <input type="radio" name="peliculas"> Acción<br>
+                        <input type="radio" name="peliculas"> Comedia<br>
+                        <input type="radio" name="peliculas"> Terror<br>
+                        <input type="radio" name="peliculas"> Ciencia ficción
+                    </div>
+
+                    <div class="pregunta">
+                        <label>10. ¿Qué dispositivos usas con más frecuencia?</label><br>
+                        <input type="checkbox"> Celular<br>
+                        <input type="checkbox"> Computador<br>
+                        <input type="checkbox"> Tablet<br>
+                        <input type="checkbox"> Consola
+                    </div>
+
+                    <div class="pregunta">
+                        <label>11. ¿Cuál es tu estación del año favorita?</label><br>
+                        <select>
+                            <option>Primavera</option>
+                            <option>Verano</option>
+                            <option>Otoño</option>
+                            <option>Invierno</option>
+                        </select>
+                    </div>
+
+                    <div class="pregunta">
+                        <label>12. Completa: Algo que me gustaría aprender es...</label><br>
+                        <input type="text">
+                    </div>
+
+                    <button type="submit">Enviar respuestas</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- WIKIPEDIA -->
+        <div id="wikipedia">
+            <iframe src="https://es.wikipedia.org/wiki/Wikipedia:Portada"></iframe>
+        </div>
+
+        <!-- FOTOGRAFIA -->
+        <div id="fotografia">
+            <div class="contenedor-foto">
+                <img src="Imagenes/ronaldo.jpg" alt="Cristiano Ronaldo">
+            </div>
+        </div>
+
+    </div>
+</div>
+</div>
+
+<!-- Panel de alumnos -->
+<div id="panelAlumnos" style="display:none; background:#d9d6b8; padding:20px 10px;">
+    <div class="container">
+        <div class="text-center mb-3">
+            <h6>Programación en la Web</h6>
+            <p class="mb-1">Grupo: B1</p>
+        </div>
+
+        <div class="row g-2">
+            <div class="col-6 col-md-3">
+                <div class="card-estudiante">
+                    <h6>Estudiante</h6>
+                    <p>Jose Alejandro Montañez Pinzon</p>
+                    <p>Código: 2234683</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="card-estudiante">
+                    <h6>Estudiante</h6>
+                    <p>Jean Lucas Nova Garcia</p>
+                    <p>Código: 2224589</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="card-estudiante">
+                    <h6>Estudiante</h6>
+                    <p>Maidy Alexnadra Ronderos Gomez</p>
+                    <p>Código: 2234507</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="card-estudiante">
+                    <h6>Estudiante</h6>
+                    <p>Maria Fernanda Ballesteros Gomez</p>
+                    <p>Código: 2234684</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <button class="btn btn-outline-light btn-sm"
+            onclick="toggleAlumnos()">
+        Los alumnos
+    </button>
+</footer>
+
+<script>
+function ocultarTodo(){
+    document.getElementById("carruselAnimales").style.display="none";
+    document.getElementById("cuento").style.display="none";
+    document.getElementById("arcoiris").style.display="none";
+    document.getElementById("mosaico").style.display="none";
+    document.getElementById("formularioHtml").style.display="none";
+    document.getElementById("wikipedia").style.display="none";
+    document.getElementById("fotografia").style.display="none";
+}
+
+function mostrarCarrusel(){
+    ocultarTodo();
+    document.getElementById("carruselAnimales").style.display="block";
+    document.getElementById("tituloAnimales").innerText="Animales";
+}
+
+function mostrarCuento(){
+    ocultarTodo();
+    document.getElementById("cuento").style.display="block";
+    document.getElementById("tituloAnimales").innerText="Cuento";
+}
+
+function mostrarArcoiris(){
+    ocultarTodo();
+    document.getElementById("arcoiris").style.display="block";
+    document.getElementById("tituloAnimales").innerText="Arco-Iris";
+}
+
+function mostrarMosaico(){
+    ocultarTodo();
+    document.getElementById("mosaico").style.display="block";
+    document.getElementById("tituloAnimales").innerText="Mosaico multimedia";
+}
+
+/* botones del navbar */
+function mostrarFormulario(){
+    ocultarTodo();
+    document.getElementById("formularioHtml").style.display="block";
+    document.getElementById("tituloAnimales").innerText="Formulario HTML5";
+}
+function mostrarWikipedia(){
+    ocultarTodo();
+    document.getElementById("wikipedia").style.display="block";
+    document.getElementById("tituloAnimales").innerText="Wikipedia";
+}
+function mostrarFotografia(){
+    ocultarTodo();
+    document.getElementById("fotografia").style.display="block";
+    document.getElementById("tituloAnimales").innerText="una fotografía";
+}
+
+/* pausar todos los audios cuando se inicia uno nuevo */
+document.addEventListener("DOMContentLoaded", function () {
+    const audios = document.querySelectorAll("audio");
+    audios.forEach(a => {
+        a.addEventListener("play", function () {
+            audios.forEach(other => {
+                if (other !== a) {
+                    other.pause();
+                    other.currentTime = 0;
+                }
+            });
+        });
+    });
+});
+
+function toggleAlumnos(){
+    const panel = document.getElementById("panelAlumnos");
+    if (panel.style.display === "none" || panel.style.display === "") {
+        panel.style.display = "block";
+        window.scrollTo({ top: document.body.scrollHeight, behavior: "smooth" });
+    } else {
+        panel.style.display = "none";
+    }
+}
+
+document.addEventListener('DOMContentLoaded', function () {
+    const tooltipTriggerList = [].slice.call(
+        document.querySelectorAll('[data-bs-toggle="tooltip"]')
+    );
+    tooltipTriggerList.map(function (el) {
+        return new bootstrap.Tooltip(el);
+    });
+});
+</script>
+
+</body>
+</html>
